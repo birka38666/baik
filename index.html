@@ -1,0 +1,620 @@
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>БАИК — Центр образования Бобровского района</title>
+<link href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,600;0,700;1,400;1,600&family=DM+Sans:wght@300;400;500&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+<nav>
+  <a class="logo" href="#" onclick="showPage('home'); return false;">
+    <div class="logo-mark">БА</div>
+    БАИК
+  </a>
+  <ul class="nav-links">
+    <li><a href="#" class="nav-item active" data-page="home">Главная</a></li>
+    <li><a href="#" class="nav-item" data-page="about">О нас</a></li>
+    <li><a href="#" class="nav-item" data-page="news">Новости</a></li>
+    <li><button class="nav-cta">Записаться</button></li>
+  </ul>
+</nav>
+
+<!-- =================== ГЛАВНАЯ =================== -->
+<div class="page active" id="page-home">
+
+  <section class="hero">
+    <div class="hero-left">
+      <div class="hero-tag">
+        <span class="hero-dot"></span>
+        Приём открыт — 2025/2026
+      </div>
+      <h1 class="fade-in">Место, где <em>рождаются</em> профессионалы</h1>
+      <p class="hero-desc fade-in">БАИК объединяет IT-КУБ, программу «Молодые профессионалы» и центр повышения мастерства. Развиваем навыки будущего у детей и взрослых.</p>
+      <div class="hero-actions fade-in">
+        <a href="#" class="btn-primary" onclick="showPage('about'); return false;">Узнать о нас</a>
+        <button class="btn-secondary">Все программы</button>
+      </div>
+    </div>
+    <div class="hero-right">
+      <img src="media/photo/main_photo.jpg" alt="БАИК — главный вход" loading="eager">
+      <div class="hero-overlay"></div>
+      <div class="hero-badge">
+        <div class="badge-stat">
+          <strong>4</strong>
+          <span>направления</span>
+        </div>
+        <div class="badge-stat">
+          <strong>IT-КУБ</strong>
+          <span>цифровое образование</span>
+        </div>
+        <div class="badge-stat">
+          <strong>МП</strong>
+          <span>молодые профи</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <div class="stats-strip">
+    <div class="stat-item">
+      <div class="stat-num">IT-КУБ</div>
+      <div class="stat-label">Цифровое образование детей</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">МП</div>
+      <div class="stat-label">Молодые профессионалы</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">ЦНППМ</div>
+      <div class="stat-label">Повышение мастерства</div>
+    </div>
+    <div class="stat-item">
+      <div class="stat-num">АГРО</div>
+      <div class="stat-label">Научно-учебные лаборатории</div>
+    </div>
+  </div>
+
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Специальности и программы</div>
+        <h2>Найдите свою<br>программу</h2>
+      </div>
+    </div>
+
+    <div class="prog-group">
+      <div class="prog-group-label">🍽️ Пищевые технологии</div>
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">🥩</div>
+          <h3>Технология продуктов питания животного происхождения</h3>
+          <p>Переработка мяса, рыбы, молока и яиц. Контроль качества и технологические процессы пищевого производства.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🌾</div>
+          <h3>Технология продуктов питания из растительного сырья</h3>
+          <p>Производство хлебобулочных, кондитерских, крупяных и других продуктов растительного происхождения.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">👨‍🍳</div>
+          <h3>Кулинарное мастерство</h3>
+          <p>Приготовление блюд, сервировка и основы поварского дела. Практические занятия в оснащённых кухнях.</p>
+          <div class="program-meta"><span>Профобучение</span><span>Очно</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prog-group">
+      <div class="prog-group-label">🌱 Сельское хозяйство</div>
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">🌿</div>
+          <h3>Агрономия</h3>
+          <p>Растениеводство, почвоведение, защита растений, агрохимия и технологии современного земледелия.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🐾</div>
+          <h3>Ветеринария</h3>
+          <p>Диагностика и лечение животных, ветеринарно-санитарная экспертиза, профилактика болезней.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">⚡</div>
+          <h3>Электротехнические системы в АПК</h3>
+          <p>Монтаж, наладка и эксплуатация электрооборудования агропромышленного комплекса.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prog-group">
+      <div class="prog-group-label">🔧 Техника и механика</div>
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">🚜</div>
+          <h3>Эксплуатация и ремонт с/х техники и оборудования</h3>
+          <p>Техническое обслуживание, диагностика и ремонт сельскохозяйственных машин и оборудования.</p>
+          <div class="program-meta"><span>Специалитет</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🔥</div>
+          <h3>Сварщик</h3>
+          <p>Ручная и частично механизированная сварка (наплавка). Металлоконструкции, допуски и контроль качества швов.</p>
+          <div class="program-meta"><span>Профобучение</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🚗</div>
+          <h3>Мастер по ремонту и обслуживанию автомобилей</h3>
+          <p>Диагностика, ремонт и техническое обслуживание легковых и грузовых автомобилей.</p>
+          <div class="program-meta"><span>Профобучение</span><span>Очно</span></div>
+        </div>
+      </div>
+    </div>
+
+    <div class="prog-group">
+      <div class="prog-group-label">💻 Цифровое образование</div>
+      <div class="programs-grid">
+        <div class="program-card">
+          <div class="program-icon">💻</div>
+          <h3>IT-КУБ</h3>
+          <p>Программирование, робототехника, цифровые технологии и разработка для детей и подростков.</p>
+          <div class="program-meta"><span>Дети и подростки</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">🔬</div>
+          <h3>АгроКУБ</h3>
+          <p>Федеральная сеть научно-учебных лабораторий. Биотехнологии и практические исследования.</p>
+          <div class="program-meta"><span>Школьники</span><span>Очно</span></div>
+        </div>
+        <div class="program-card">
+          <div class="program-icon">📚</div>
+          <h3>ЦНППМ</h3>
+          <p>Непрерывное повышение профессионального мастерства педагогических работников района.</p>
+          <div class="program-meta"><span>Педагоги</span><span>Очно / онлайн</span></div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="video-inner">
+      <div class="video-text">
+        <div class="section-tag">Жизнь центра</div>
+        <h2>Смотрите, как<br>мы учим думать</h2>
+        <p>Наш подход — не заучивание фактов, а развитие практических навыков. Посмотрите, как проходит обучение изнутри.</p>
+        <button class="video-btn">
+          <span class="video-play-icon">▶</span>
+          Смотреть видео
+        </button>
+      </div>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube.com/embed/ScMzIvxBSi4?controls=1&modestbranding=1&rel=0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          title="О нашем центре">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Фотогалерея</div>
+        <h2>Жизнь<br>в центре</h2>
+      </div>
+    </div>
+    <div class="gallery-grid">
+      <div class="gallery-item">
+        <img src="media/photo/main_photo.jpg" alt="БАИК">
+      </div>
+      <div class="gallery-item">
+        <img src="media/photo/young_master_1.jpg" alt="Молодые профессионалы — награждение">
+      </div>
+      <div class="gallery-item">
+        <img src="media/photo/young_master_2.jpg" alt="Кулинарный мастер-класс">
+      </div>
+      <div class="gallery-item">
+        <img src="media/photo/young_master_3.jpg" alt="Научная лаборатория">
+      </div>
+      <div class="gallery-item">
+        <img src="media/photo/young_master_1.jpg" alt="Мероприятия центра">
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Готовы стать частью<br><em>нашего сообщества?</em></h2>
+    <button class="btn-white">Записаться на программу →</button>
+  </section>
+
+  <footer>
+    <p>© 2025 БАИК. Все права защищены.</p>
+    <div class="footer-links">
+      <a href="#">Контакты</a>
+      <a href="#" onclick="showPage('news'); return false;">Новости</a>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+</div>
+
+<!-- =================== О НАС =================== -->
+<div class="page" id="page-about">
+
+  <section class="about-hero">
+    <div class="about-hero-img">
+      <img src="media/photo/main_photo.jpg" alt="БАИК — главный корпус">
+      <div class="about-img-label">Бобровский район, Воронежская область</div>
+    </div>
+    <div class="about-text">
+      <div class="section-tag">О нас</div>
+      <h2 style="margin-bottom:1.5rem;">Многофункциональный<br>центр образования</h2>
+      <p>Наш центр объединяет несколько ключевых направлений: IT-КУБ для цифрового образования детей, программу «Молодые профессионалы» по сельскому хозяйству, центр непрерывного повышения мастерства педагогов и федеральную сеть научно-учебных лабораторий АгроКУБ.</p>
+      <p>Мы создаём пространство, где дети, подростки и педагоги могут развиваться, осваивать профессии будущего и получать практические навыки в современно оснащённых мастерских и лабораториях.</p>
+      <p>Центр работает в рамках федеральных программ поддержки образования и является частью общероссийской инфраструктуры развития компетенций.</p>
+      <div style="margin-top:2rem; display:flex; gap:1rem; flex-wrap:wrap;">
+        <a href="#" class="btn-primary" onclick="showPage('home'); return false;">Наши программы</a>
+        <button class="btn-secondary">Связаться с нами</button>
+      </div>
+    </div>
+  </section>
+
+  <section class="values-section">
+    <div class="section-tag">Наши ценности</div>
+    <h2>На чём мы строим<br>обучение</h2>
+    <div class="values-grid">
+      <div class="value-card">
+        <div class="value-num">01</div>
+        <h3>Практика прежде всего</h3>
+        <p>Каждое занятие — это реальный опыт, а не только теория. Дети учатся делая.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">02</div>
+        <h3>Современное оборудование</h3>
+        <p>Оснащённые лаборатории, кулинарные мастерские и IT-классы для качественного обучения.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">03</div>
+        <h3>Профориентация</h3>
+        <p>Помогаем детям и подросткам найти своё призвание и познакомиться с реальными профессиями.</p>
+      </div>
+      <div class="value-card">
+        <div class="value-num">04</div>
+        <h3>Развитие педагогов</h3>
+        <p>Поддерживаем учителей через программы повышения квалификации и обмена опытом.</p>
+      </div>
+    </div>
+  </section>
+
+  <section class="team-section">
+    <div class="section-header">
+      <div>
+        <div class="section-tag">Наши мероприятия</div>
+        <h2>Молодые<br>профессионалы</h2>
+      </div>
+    </div>
+    <div class="team-grid">
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="media/photo/young_master_1.jpg" alt="Команда и участники">
+        </div>
+        <div class="team-info">
+          <h3>Конкурс «Шеф-повар»</h3>
+          <span>Молодые профессионалы</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="media/photo/young_master_2.jpg" alt="Кулинарный мастер-класс">
+        </div>
+        <div class="team-info">
+          <h3>Кулинарный мастер-класс</h3>
+          <span>Практические занятия</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="media/photo/young_master_3.jpg" alt="АгроКУБ лаборатория">
+        </div>
+        <div class="team-info">
+          <h3>АгроКУБ — лаборатория</h3>
+          <span>Научные исследования</span>
+        </div>
+      </div>
+      <div class="team-card">
+        <div class="team-photo">
+          <img src="media/photo/main_photo.jpg" alt="Главный корпус">
+        </div>
+        <div class="team-info">
+          <h3>Наш центр</h3>
+          <span>Бобровский район</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="video-section">
+    <div class="video-inner">
+      <div class="video-text">
+        <div class="section-tag">История и миссия</div>
+        <h2>Посмотрите<br>нашу историю</h2>
+        <p>О том, как работает центр, какие программы реализуются и почему это важно для Бобровского района.</p>
+      </div>
+      <div class="video-frame">
+        <iframe
+          src="https://www.youtube.com/embed/ScMzIvxBSi4?controls=1&modestbranding=1&rel=0"
+          allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture"
+          allowfullscreen
+          title="О центре образования">
+        </iframe>
+      </div>
+    </div>
+  </section>
+
+  <section class="timeline-section">
+    <div class="section-tag">Направления</div>
+    <h2 style="color:white; margin-bottom:0;">Что мы делаем</h2>
+    <div class="timeline">
+      <div class="tl-item">
+        <div class="tl-dot">IT</div>
+        <div class="tl-year">IT-КУБ</div>
+        <div class="tl-text">Центр цифрового образования детей. Программирование, робототехника, цифровые навыки.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">МП</div>
+        <div class="tl-year">Молодые профи</div>
+        <div class="tl-text">Ранняя профориентация по направлению «Сельское хозяйство» и смежным специальностям.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">ПМ</div>
+        <div class="tl-year">ЦНППМ</div>
+        <div class="tl-text">Непрерывное повышение профессионального мастерства педагогических работников района.</div>
+      </div>
+      <div class="tl-item">
+        <div class="tl-dot">АГ</div>
+        <div class="tl-year">АгроКУБ</div>
+        <div class="tl-text">Федеральная сеть научно-учебных лабораторий. Практические исследования в биологии и агрономии.</div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-section">
+    <h2>Хотите узнать больше<br><em>о программах и записи?</em></h2>
+    <button class="btn-white">Связаться с нами →</button>
+  </section>
+
+  <footer>
+    <p>© 2025 БАИК. Все права защищены.</p>
+    <div class="footer-links">
+      <a href="#">Контакты</a>
+      <a href="#" onclick="showPage('news'); return false;">Новости</a>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+</div>
+
+<!-- =================== НОВОСТИ =================== -->
+<div class="page" id="page-news">
+
+  <section class="news-hero">
+    <div class="section-tag">Новости</div>
+    <h1>Жизнь<br><em>центра</em></h1>
+    <p>Мероприятия, достижения, события и важные объявления Центра образования Бобровского района.</p>
+  </section>
+
+  <div class="news-filters">
+    <button class="filter-btn active" onclick="filterNews('all', this)">Все новости</button>
+    <button class="filter-btn" onclick="filterNews('it', this)">IT-КУБ</button>
+    <button class="filter-btn" onclick="filterNews('mp', this)">Молодые профессионалы</button>
+    <button class="filter-btn" onclick="filterNews('agro', this)">АгроКУБ</button>
+    <button class="filter-btn" onclick="filterNews('events', this)">Мероприятия</button>
+  </div>
+
+  <section class="news-section">
+    <div class="news-grid" id="newsGrid">
+
+      <article class="news-card featured" data-cat="mp">
+        <div class="news-thumb">
+          <img src="media/photo/young_master_1.jpg" alt="Молодые профессионалы">
+        </div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">Молодые профессионалы</span>
+              <span class="news-date">12 мая 2025</span>
+            </div>
+            <h3>Конкурс «Шеф-повар» собрал юных кулинаров со всего района</h3>
+            <p>В нашем центре прошёл районный конкурс кулинарного мастерства среди школьников. Участники готовили блюда из свежих продуктов, представляли собственные рецепты и демонстрировали навыки сервировки. Мероприятие собрало более 30 участников из 12 школ Бобровского района.</p>
+          </div>
+          <a class="news-link" href="#">Читать полностью →</a>
+        </div>
+      </article>
+
+      <article class="news-card sidebar" data-cat="events">
+        <div class="news-meta">
+          <span class="news-tag">Объявление</span>
+          <span class="news-date">20 мая 2025</span>
+        </div>
+        <h3>Открыт приём заявок на летние программы 2025</h3>
+        <p>Запись на все направления центра на летний период уже открыта. Успейте занять место!</p>
+        <a class="news-link" href="#">Подать заявку →</a>
+      </article>
+
+      <article class="news-card" data-cat="agro">
+        <div class="news-thumb">
+          <img src="media/photo/young_master_3.jpg" alt="АгроКУБ">
+        </div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">АгроКУБ</span>
+              <span class="news-date">5 мая 2025</span>
+            </div>
+            <h3>Юные агрономы вырастили первый урожай в лаборатории</h3>
+            <p>Участники программы АгроКУБ успешно завершили первый цикл выращивания растений в условиях научно-учебной лаборатории центра.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="mp">
+        <div class="news-thumb">
+          <img src="media/photo/young_master_2.jpg" alt="Мастер-класс">
+        </div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">Молодые профессионалы</span>
+              <span class="news-date">28 апреля 2025</span>
+            </div>
+            <h3>Мастер-класс по приготовлению десертов прошёл в нашем центре</h3>
+            <p>Шеф-повар из Воронежа провёл открытый мастер-класс для участников программы «Молодые профессионалы».</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="it">
+        <div class="news-thumb-placeholder">💻</div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">IT-КУБ</span>
+              <span class="news-date">20 апреля 2025</span>
+            </div>
+            <h3>Воспитанники IT-КУБа заняли призовые места на олимпиаде</h3>
+            <p>Команда нашего центра успешно выступила на региональной олимпиаде по программированию среди школьников Воронежской области.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="events">
+        <div class="news-thumb">
+          <img src="media/photo/main_photo.jpg" alt="Центр">
+        </div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">Мероприятия</span>
+              <span class="news-date">10 апреля 2025</span>
+            </div>
+            <h3>День открытых дверей собрал более 200 гостей</h3>
+            <p>Родители и школьники смогли познакомиться со всеми направлениями работы центра, посетить лаборатории и пообщаться с педагогами.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="it">
+        <div class="news-thumb-placeholder">🤖</div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">IT-КУБ</span>
+              <span class="news-date">1 апреля 2025</span>
+            </div>
+            <h3>Новый курс по робототехнике стартует в мае</h3>
+            <p>Центр запускает продвинутый курс по робототехнике и основам искусственного интеллекта для учеников 7–9 классов.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="agro">
+        <div class="news-thumb-placeholder">🌱</div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">АгроКУБ</span>
+              <span class="news-date">22 марта 2025</span>
+            </div>
+            <h3>Центр вошёл в федеральную сеть агронаучных лабораторий</h3>
+            <p>Наш центр официально вступил в федеральную сеть научно-учебных лабораторий АгроКУБ, получив доступ к современному оборудованию и методикам.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+      <article class="news-card" data-cat="events">
+        <div class="news-thumb-placeholder">🏆</div>
+        <div class="news-body">
+          <div>
+            <div class="news-meta">
+              <span class="news-tag">Мероприятия</span>
+              <span class="news-date">15 марта 2025</span>
+            </div>
+            <h3>Итоги районного чемпионата «Молодые профессионалы — 2025»</h3>
+            <p>Подведены итоги районного этапа чемпионата профессионального мастерства. Наши участники заняли 5 призовых мест из 8 возможных.</p>
+          </div>
+          <a class="news-link" href="#">Читать →</a>
+        </div>
+      </article>
+
+    </div>
+
+    <div class="pagination">
+      <button class="page-btn active">1</button>
+      <button class="page-btn">2</button>
+      <button class="page-btn">3</button>
+      <button class="page-btn">→</button>
+    </div>
+  </section>
+
+  <div class="subscribe-strip">
+    <div>
+      <h3>Будьте в курсе событий</h3>
+      <p>Подпишитесь на новости центра и получайте обновления первыми</p>
+    </div>
+    <div class="subscribe-form">
+      <input class="subscribe-input" type="email" placeholder="Ваш e-mail">
+      <button class="btn-primary">Подписаться</button>
+    </div>
+  </div>
+
+  <footer>
+    <p>© 2025 БАИК. Все права защищены.</p>
+    <div class="footer-links">
+      <a href="#">Контакты</a>
+      <a href="#" onclick="showPage('news'); return false;">Новости</a>
+      <a href="#">Политика конфиденциальности</a>
+    </div>
+  </footer>
+</div>
+
+<!-- LIGHTBOX -->
+<div class="lightbox" id="lightbox" role="dialog" aria-modal="true">
+  <div class="lightbox-backdrop" id="lightboxBackdrop"></div>
+  <div class="lightbox-img-wrap">
+    <button class="lightbox-close" id="lightboxClose" aria-label="Закрыть">✕</button>
+    <img id="lightboxImg" src="" alt="">
+  </div>
+</div>
+
+<!-- VIDEO LIGHTBOX -->
+<div class="video-lightbox" id="videoLightbox" role="dialog" aria-modal="true">
+  <div class="video-lightbox-backdrop" id="videoLightboxBackdrop"></div>
+  <div class="video-lightbox-wrap">
+    <button class="video-lightbox-close" id="videoLightboxClose" aria-label="Закрыть">✕</button>
+    <iframe id="videoLightboxIframe" src="" allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" allowfullscreen></iframe>
+  </div>
+</div>
+
+<!-- ARTICLE MODAL -->
+<div class="article-modal" id="articleModal" role="dialog" aria-modal="true">
+  <div class="article-modal-backdrop" id="articleModalBackdrop"></div>
+  <div class="article-modal-content" id="articleModalContent">
+    <button class="article-modal-close" id="articleModalClose" aria-label="Закрыть">✕</button>
+  </div>
+</div>
+
+<script src="java.js"></script>
+</body>
+</html>
